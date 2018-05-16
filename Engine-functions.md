@@ -71,11 +71,16 @@ Import a texture image, PNG or JPG. More formats should work too. However, gifs 
 
 
 ### draw(sprite, x, y, scale)
-Draw an image on the canvas. Scale does not have to be provided. This will also make it show up in the debug overlay (feature coming soon).
+Draw an image on the canvas. Scale does not have to be provided. 
+Sprite can be either an Image or the name of a texture. If you only provide a sprite and or a scale the image will be drawn in the center of canvas. This is usefull when testing out scales and textures.
+This will also make it show up in the debug overlay (feature coming soon).
 ```javascript
 //Example
-draw(t("rabbit"), 250, 100, .5)
+draw("rabbit", 250, 100, .5)
 ```
+
+### drawC(sprite, x, y, scale)
+This is the same as `draw()` but the x and y are the center points of the drawn image. 
 
 ### importSpriteSheet(path, amount)
 Import a bigger amount of images. Designed for after effects PNG sequence exports. Supports any format that starts at 0. If the starting image looks like image_0000.png, then you should enter image_XXXX.png. Make sure the amount is right too!
