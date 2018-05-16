@@ -1,0 +1,3 @@
+Updating the version of Mini-rumble is super easy, hotfixes are updated automatically with every new commit. To edit the minor or major you have to provide the full version in the beginning of your commit. Example: To update from 0.6.2 => 0.7.0, the commit message should equal: "v.0.7 {message}" (without the quotes or brackets)
+
+![](https://camo.githubusercontent.com/ed330db9e9d5d676d1f7a86b8c3dfc6260e798fc/68747470733a2f2f692e696d6775722e636f6d2f724c694f6b4d4f2e6a7067)
