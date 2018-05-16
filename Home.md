@@ -17,7 +17,7 @@ var nameOfMinigame = {
     /* If your mini-game contains textures, enter them in here. default path is /textures. */
   sounds: [
     "filename.mp3"
-  ]
+  ],
   /* If your mini-game contains sound effects, enter them in here. default path is /sounds. */
   init: function(difficulty){
     this.example = "example"; // This is how you would initiate a variable.
