@@ -1,6 +1,6 @@
 ### Welcome to the Mini-Rumble Docs! 
 
-Here, all the library has to offer will documented so that anyone can create their own Mini-Rumble game! To start of, this is how the structure for a mini game looks. It should be located in the folder `/minigames` in a file with the same name as the mini-game variable. Check out the minigames folder to see a bunch of examples!
+Here, all the library has to offer will documented so that anyone can create their own Mini-Rumble game! To start of, this is how the structure for a mini game looks. It should be located in the folder `/minigames` in a file with the same name as the mini-game variable. Check out the minigames folder to see a bunch of examples! Remember to link the script file in index.html
 
 ```javascript
 var nameOfMinigame = {
@@ -34,4 +34,6 @@ var nameOfMinigame = {
     /* Logic is called on a keypress, you can use this for key initiated actions. */
   }
 }
+
+miniGames.push(nameOfMinigame); /* Push to the global mini-games variable */
 ```
