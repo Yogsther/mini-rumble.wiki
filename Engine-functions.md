@@ -58,3 +58,42 @@ cleared(0) // Immediately clear game, move over to next mini-game.
 
 Import a sound file. Default directory is /sounds/ Use playSound() to play the sound. If you want to change pitch or anything advanced, use s(name) to get direct access to the variable.
 
+### importTexture(texturePath)
+Import a texture image, PNG or JPG. More formats should work too. However, gifs do not work - If you want an animated sprite you have to use importSpriteSheet and animate the cycle yourself. Deafult directory is `/textures`
+```javascript
+/* Example: Import an and draw it.
+ * Org directory for image: /textures/bunny/bunnyRed.png
+ */
+
+ importTexture("bunny/bunnyRed.png"); // Import
+ draw(t("bunnyRed"), 50, 50); // Draw
+```
+
+
+### draw(sprite, x, y, scale)
+Draw an image on the canvas. Scale does not have to be provided. This will also make it show up in the debug overlay (feature coming soon).
+```javascript
+//Example
+draw(t("rabbit"), 250, 100, .5)
+```
+
+### importSpriteSheet(path, amount)
+Import a bigger amount of images. Designed for after effects PNG sequence exports. Supports any format that starts at 0. If the starting image looks like image_0000.png, then you should enter image_XXXX.png. Make sure the amount is right too!
+
+```javascript
+/*  If the path is: "textures/overlay/overlay_00.png => overlay_19.png"
+    Then expected input path is: "overlay/overlay_XX.png", amount: 20
+*/
+
+ var sprites = importSpriteSheet("overlay/overlay_XX.png", 20); // Import and store a copy of the images in the sprite 
+ variable. All sprites are also stored in the textures array.
+ draw(sprites[0], 50, 50); // Draw the first sprite in the sheet.
+```
+
+### fill(color)
+Fill the entire screen with one solid color. Can be hex, rgb or rgba.
+```javascript
+/* Example */
+fill("#111");
+```
+
